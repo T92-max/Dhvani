@@ -34,12 +34,6 @@ docker compose up --build
 
 Open **http://localhost:3000** in Chrome. Stop with `Ctrl + C`, then `docker compose down`.
 
-## Environment variables
-
-| Variable | Required | Description |
-|---|---|---|
-| `GEMINI_API_KEY` | Optional | Gemini key for AI-assisted features. `[CHECK: match your code]` |
-| `PORT` | Optional | Server port, default `3000` |
 
 ## Run without Docker
 
