@@ -1,0 +1,6 @@
+{
+  "name": "Dhvani",
+  "description": "Voice-driven bilingual Kannada and English direct-calling app for seniors with real-time transcription, quick-access family buttons, two-step call verification, and persistent audio guidance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
