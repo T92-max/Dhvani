@@ -17,7 +17,7 @@ Seniors struggle with small English menus and dialpads, and fear calling the wro
 - **Daily answers by voice:** time, date, weather, recent calls.
 - **Practice Mode:** try everything with no real calls.
 - **Caregiver Mode:** 3-second long-press plus PIN to manage contacts and medicines.
-- **Voice input:** browser microphone (Web Speech API) or Wispr Flow dictation. `[CHECK: describe how your build uses Wispr Flow]`
+- **Voice input:** browser microphone (Web Speech API) or Wispr Flow dictation. 
 
 Languages: Kannada, English and Kanglish.
 
@@ -47,10 +47,15 @@ npm run dev
 
 ## Try it
 
-Use Chrome and allow the microphone. Tap the mic and say "Call my son" or "Maganige call maadu", then tap green or say Yes. Caregiver Mode: hold the caregiver link for 3 seconds, PIN `1234` `[CHECK]`.
+Use Chrome and allow the microphone. Tap the mic and say "Call my son" or "Maganige call maadu", then tap green or say Yes. Caregiver Mode: hold the caregiver link for 3 seconds.
+
 
 ## Limitations
 
 - Kannada speech recognition varies by device; the confirmation step keeps mistakes safe.
 - Data is stored in the browser, not synced to a server.
 - Microphone needs `localhost` or HTTPS. Calls open the phone's dialler, so test on a phone.
+
+
+
+This Project is built using Google AI Studio and Wispr Flow
